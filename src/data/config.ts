@@ -1,0 +1,87 @@
+export const config = {
+  hero: {
+    projectName: "THE PINNACLE",
+    tagline: "Experience Luxury Living at its Peak",
+    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=2000",
+    ctaText: "Enquire Now",
+    highlights: [
+      { label: "Floors", value: "35+" },
+      { label: "Unit Types", value: "3 & 4 BHK" },
+      { label: "Possession", value: "Dec 2026" },
+      { label: "RERA No.", value: "PRM/KA/RERA/1234/567" },
+    ],
+  },
+  about: {
+    title: "About The Project",
+    description: "The Pinnacle redefines modern urban living with architectural brilliance and uncompromising quality. Designed for those who appreciate the finer things in life, it offers panoramic city views, state-of-the-art amenities, and a sustainable living environment. Our vision is to create a community that thrives in harmony with nature while enjoying world-class luxuries.",
+    developer: "Developed by Horizon Estates, a legacy of trust and excellence spanning over two decades.",
+    usps: [
+      { title: "Prime Location", description: "Heart of the city, connected to major hubs.", icon: "MapPin" },
+      { title: "24/7 Security", description: "Advanced multi-tier security system.", icon: "ShieldCheck" },
+      { title: "Green Building", description: "IGBC Gold certified sustainable design.", icon: "Leaf" },
+      { title: "Smart Homes", description: "Integrated home automation systems.", icon: "Home" },
+    ],
+  },
+  gallery: [
+    { src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=1200", alt: "Exterior View 1", category: "Exterior" },
+    { src: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200", alt: "Modern Living Room", category: "Interior" },
+    { src: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200", alt: "Exterior View 2", category: "Exterior" },
+    { src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=1200", alt: "Luxurious Bedroom", category: "Interior" },
+    { src: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=1200", alt: "Infinity Pool", category: "Amenities" },
+    { src: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=1200", alt: "Fitness Center", category: "Amenities" },
+  ],
+  amenities: [
+    { label: "Ample Parking", icon: "Car" },
+    { label: "High-speed Elevators", icon: "ArrowUpFromLine" },
+    { label: "100% Power Backup", icon: "BatteryCharging" },
+    { label: "Exclusive Clubhouse", icon: "Coffee" },
+    { label: "Fully Equipped Gym", icon: "Dumbbell" },
+    { label: "24/7 Security", icon: "Shield" },
+    { label: "Landscaped Gardens", icon: "TreePine" },
+    { label: "Swimming Pool", icon: "Waves" },
+  ],
+  units: [
+    {
+      type: "3 BHK Premium",
+      area: "1,850 sq.ft.",
+      price: "From $850,000",
+      floors: "2nd to 15th",
+      specs: "Spacious living with 3 beds, 3 baths, and a modular kitchen.",
+    },
+    {
+      type: "4 BHK Luxury",
+      area: "2,450 sq.ft.",
+      price: "From $1.2M",
+      floors: "16th to 30th",
+      specs: "Premium finishes, walk-in closets, and panoramic city views.",
+    },
+    {
+      type: "Penthouse",
+      area: "4,200 sq.ft.",
+      price: "On Request",
+      floors: "31st to 35th",
+      specs: "Ultra-luxury living with private terrace and plunge pool.",
+    },
+  ],
+  location: {
+    address: "123 Horizon Avenue, Downtown District, City - 500001",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.7559038178!2d72.71354054393038!3d19.081758707468655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1786986439108!5m2!1sen!2sin",
+    landmarks: [
+      { name: "International School", distance: "1.2 km" },
+      { name: "City Center Mall", distance: "2.5 km" },
+      { name: "General Hospital", distance: "3.0 km" },
+      { name: "Central Metro Station", distance: "0.5 km" },
+      { name: "International Airport", distance: "15 km" },
+    ],
+  },
+  contact: {
+    phone: "+1 (555) 123-4567",
+    email: "sales@thepinnacle.com",
+    officeHours: "Mon-Sun: 9:00 AM - 6:00 PM",
+    socials: {
+      instagram: "https://instagram.com",
+      facebook: "https://facebook.com",
+      twitter: "https://twitter.com",
+    },
+  },
+};
